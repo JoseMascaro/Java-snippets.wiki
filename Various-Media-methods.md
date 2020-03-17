@@ -14,4 +14,13 @@ footImageView.animate().scaleX(0.5f).scaleY(0.5f).setDuration(timeInMiliseconds)
 MediaPlayer fooPlayer = MediaPlayer.create(context, R.raw.someAudio)
 fooPlayer.start()
 
+//VideoView
+VideoView videoView = (VideoView) findViewById(R.id.someVideo);
+videoView.setVideoPath("android.resource://" + getPackageName() + "/" + R.raw.someVideo)
+//Media controller for the videoView
+MediaController mediaController = new MediaController(this);
+mediaController.setAnchorView(videoView);
+videoView.setMediaController(mediaController);
+videoView.start();
+
 ```
