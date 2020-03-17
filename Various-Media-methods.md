@@ -23,4 +23,14 @@ mediaController.setAnchorView(videoView);
 videoView.setMediaController(mediaController);
 videoView.start();
 
+//get the view id
+int id = view.getId();
+String ourId = "";
+ourId = view.getResources().getResourcesEntryName(id);
+
+int resourceId = getResources().getIdentifier(ourId,"raw","com.example.josemascaro.basicphrases");
+MediaPlayer mplayer = new MediaPlayer(this,resourceId);
+mplayer.start();
+
+Log.i("Id","ourId");
 ```
