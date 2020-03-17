@@ -4,7 +4,12 @@
    //opacity. alpha(0f) represents no opacity. Other methods(translateX, translateY...)
    fooImageView.animate().alpha(1f).setDuration(timeInMiliseconds);
    //if you want the image to move
-   footImageView.anime().TranslationXBy(1000f).setDuration(timeInMiliseconds);
+   footImageView.animate().translationXBy(1000f).setDuration(timeInMiliseconds);
+   //if you want to rotate it
+   footImageView.animate().rotation(180f).setDuration(timeInMiliseconds);
+   //if you want to scale it
+   footImageView.animate().scaleX(0.5f).scaleY(0.5f).setDuration(timeInMiliseconds);
+
 
 
 
