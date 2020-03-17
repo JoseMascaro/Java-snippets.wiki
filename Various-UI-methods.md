@@ -12,5 +12,6 @@ footImageView.animate().scaleX(0.5f).scaleY(0.5f).setDuration(timeInMiliseconds)
 
 // Media player
 MediaPlayer fooPlayer = MediaPlayer.create(context, R.raw.someAudio)
+fooPlayer.start()
 
 ```
