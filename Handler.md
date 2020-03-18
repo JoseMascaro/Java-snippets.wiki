@@ -1,4 +1,4 @@
-##Create a Handler
+## Create a Handler
 ```java
 final Handler handler = new Handler();
 Runnable run = new Runnable(){
@@ -13,3 +13,4 @@ Runnable run = new Runnable(){
 
 handler.post(run);
 ```
+[Handler Documentation](https://developer.android.com/reference/android/os/Handler#postDelayed(java.lang.Runnable,%20java.lang.Object,%20long))
