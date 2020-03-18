@@ -6,15 +6,15 @@
 ```
 ## Default main class
 ```java
-public class MyClass {
-    public static void main(String args[]) {
-      int x=10;
-      int y=25;
-      int z=x+y;
+    public class MyClass {
+      public static void main(String args[]) {
+        int x=10;
+        int y=25;
+        int z=x+y;
 
-      System.out.println("Sum of x+y = " + z);
+        System.out.println("Sum of x+y = " + z);
+      }
     }
-}
 ```
 ## Variables
 Variables are containers for storing data values.
