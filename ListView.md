@@ -12,7 +12,7 @@ ArrayList<String> myFamily = new ArrayList<String>();
 myFamily.add("Item1");
 myFamily.add("Item2");
 ```
-## Create an ArrayAdapter an assign it
+### Create an ArrayAdapter an assign it
 ```java
 ArrayAdapter<String> arrayAdapter = new ArrayAdapter<String>(this,android.R.layout.simple_list_item_1,myFamily);
 myListView.setAdapter(arrayAdapter);
