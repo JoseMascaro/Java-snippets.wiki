@@ -18,5 +18,15 @@ ArrayAdapter<String> arrayAdapter = new ArrayAdapter<String>(this,android.R.layo
 myListView.setAdapter(arrayAdapter);
 ```
 
+##Set ListView onClickListener 
+```java
+myListView.setOnItemClickListener(new AdapterView.OnItemClickListener(){
+   @Override
+   public void onItemClick(AdapterView<?> parent, View view, int position, long id){
+     Log.i("Person tapped: ", myFamily.get(position));
+   }
+});
+```
+
 
 
